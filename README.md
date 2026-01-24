@@ -1,4 +1,4 @@
-# 🎀 Hi there, I'm XtreamAstroo! ✨💎
+#  Hi there, I'm XtreamAstroo! ✨💎
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=B2E2D2&height=200&section=header&text=XtreamAstroo%20World&fontSize=50&animation=fadeIn&fontAlignY=35" alt="Header" />
@@ -27,7 +27,7 @@
 ---
 
 ### 🌸 My Radiant Projects
-- 💎 **[ILLIT Fan-Page](https://xtreamastroo-illit.netlify.app)**: A magical fan-page featuring ILLIT with a built-in music player and dreamcore vibes.
+- 💎 **[ILLIT Fan-Page](https://koreanpopgroup.netlify.app/illit)**: A magical fan-page featuring ILLIT with a built-in music player and dreamcore vibes.
 - 📚 **Learning Journey**: Storing my HTML & CSS practice from various curriculums.
 
 ---
