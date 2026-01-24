@@ -9,8 +9,8 @@
 ---
 
 ### 💫 About My Journey
-- 🔭 **Current Focus**: Student and Aspiring Programmer at **[ISI NAMA SEKOLAHMU DI SINI]**.
-- 🎧 **Music Soul**: Currently obsessed with **Magnetic - ILLIT** and their dreamcore/magical girl concept.
+- 🔭 **Current Focus**: Student and Aspiring Programmer at **SMKN 4 BANJARMASIN**.
+- 🎧 **Music Soul**: Currently obsessed with **NOT ME - ILLIT** and their dreamcore/magical girl concept.
 - ✨ **Aesthetics**: Love clean code, pastel colors, and creating web experiences that feel magical.
 - 💻 **Future Goal**: Loading my path to become a professional developer.
 
@@ -22,7 +22,7 @@
 | **Languages** | HTML5, CSS3, JavaScript |
 | **Frameworks** | Bootstrap 5 |
 | **Tools** | VS Code, Git, GitHub, Netlify |
-| **Operating System** | Windows (Acer Laptop) |
+| **Operating System** | Windows |
 
 ---
 
