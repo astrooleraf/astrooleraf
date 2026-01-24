@@ -14,6 +14,13 @@
 - ✨ **Aesthetics**: Love clean code, pastel colors, and creating web experiences that feel magical.
 - 💻 **Future Goal**: Loading my path to become a professional developer.
 
+### 🎀 My Magical Inspiration
+<p align="center">
+  <img src="https://www.allkpop.com/upload/2025/11/content/101303/1762797808-image.png" width="600" alt="ILLIT Members" style="border-radius: 20px; box-shadow: 0 10px 30px rgba(0,0,0,0.1);" />
+  <br>
+  <i>"You, you, you, you, like it's magnetic..."</i> ✨
+</p>
+
 ---
 
 ### 🛠️ Magical Toolbox (Skills)
