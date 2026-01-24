@@ -1,7 +1,7 @@
 #  Hi there, I'm XtreamAstroo! ✨💎
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=blue&height=200&section=header&text=XtreamAstroo%20World&fontSize=50&animation=fadeIn&fontAlignY=35" alt="Header" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=B2E2D2&height=200&section=header&text=XtreamAstroo%20World&fontSize=50&animation=fadeIn&fontAlignY=35" alt="Header" />
 </p>
 
 > "Magnetic vibes only in my code. Chasing dreams and logic through the radiant stars." 🌙🚀
